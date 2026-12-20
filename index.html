@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DJ Zemaw | Ethiopian • Eritrean • Afrobeats • Amapiano • Hip-Hop • Pop</title>
+  <meta name="description" content="DJ Zemaw — Immersive sound, Vibrant energy, Elevated vibe, Unforgettable moments. Event DJ for Weddings, Birthdays, Graduations, Corporate & Cultural Events. Book now: +1 202 352 7923." />
+  <meta name="theme-color" content="#0e0520" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <style>
+    /* ================= BRAND COLORS FROM LOGO ================= */
+    :root {
+      --bg: #0e0520;
+      --bg-deep: #160834;
+      --surface: #210e4a;
+      --surface-2: #2c1461;
+      --pink: #ff2aa3;
+      --pink-hot: #ec008c;
+      --cyan: #00e5ff;
+      --lime: #b8ff2c;
+      --text: #ffffff;
+      --muted: #cbbbe8;
+      --radius: 16px;
+      --glow-pink: 0 0 28px rgba(255, 42, 163, 0.45);
+      --glow-cyan: 0 0 28px rgba(0, 229, 255, 0.4);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Outfit', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    .container { width: min(1180px, 92%); margin-inline: auto; }
+    section { padding: 90px 0; position: relative; }
+
+    h2 {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+      background: linear-gradient(90deg, var(--pink), var(--cyan), var(--lime));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .section-sub {
+      color: var(--muted);
+      max-width: 660px;
+      margin-bottom: 36px;
+      font-size: 1.05rem;
+    }
+
+    /* ================= BUTTONS ================= */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 26px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.95rem;
+      transition: all 0.25s ease;
+      cursor: pointer;
+      border: none;
+      font-family: inherit;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--pink), var(--cyan));
+      color: #0e0520;
+      box-shadow: var(--glow-pink);
+    }
+    .btn-primary:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 0 36px rgba(255,42,163,0.7); }
+    .btn-outline {
+      background: rgba(255,255,255,0.04);
+      border: 1.5px solid var(--cyan);
+      color: var(--cyan);
+    }
+    .btn-outline:hover { background: var(--cyan); color: #0e0520; box-shadow: var(--glow-cyan); }
+    .btn-lime {
+      background: var(--lime);
+      color: #0e0520;
+    }
+    .btn-lime:hover { transform: translateY(-3px); box-shadow: 0 0 26px rgba(184,255,44,0.6); }
+
+    /* ================= HEADER / NAV ================= */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      backdrop-filter: blur(14px);
+      background: rgba(14, 5, 32, 0.88);
+      border-bottom: 1px solid rgba(255, 42, 163, 0.22);
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand img {
+      width: 52px;
+      height: 52px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 2px solid var(--pink);
+      box-shadow: var(--glow-pink);
+    }
+    .brand-text {
+      font-weight: 900;
+      font-size: 1.35rem;
+      letter-spacing: -0.02em;
+    }
+    .brand-text span { color: var(--pink); }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      list-style: none;
+    }
+    .nav-links a {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--muted);
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--cyan); }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: var(--text);
+      font-size: 1.8rem;
+      cursor: pointer;
+    }
+
+    /* ================= HERO ================= */
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      background:
+        radial-gradient(circle at 18% 25%, rgba(255, 42, 163, 0.28), transparent 45%),
+        radial-gradient(circle at 82% 70%, rgba(0, 229, 255, 0.22), transparent 45%),
+        radial-gradient(circle at 55% 15%, rgba(184, 255, 44, 0.12), transparent 35%),
+        var(--bg);
+      overflow: hidden;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: rgba(0, 229, 255, 0.12);
+      border: 1px solid rgba(0, 229, 255, 0.45);
+      color: var(--cyan);
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(2.6rem, 6vw, 4.4rem);
+      font-weight: 900;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: 20px;
+    }
+    .hero h1 .gradient {
+      background: linear-gradient(90deg, var(--pink), var(--cyan), var(--lime));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 1.15rem;
+      max-width: 560px;
+      margin-bottom: 30px;
+    }
+    .hero-buttons { display: flex; gap: 14px; flex-wrap: wrap; }
+    .hero-logo-wrap {
+      display: flex;
+      justify-content: center;
+      position: relative;
+    }
+    .hero-logo-wrap img {
+      width: min(420px, 90%);
+      border-radius: 24px;
+      border: 2px solid rgba(255, 42, 163, 0.5);
+      box-shadow: 0 0 50px rgba(255, 42, 163, 0.4), 0 0 80px rgba(0, 229, 255, 0.25);
+      animation: floatLogo 4s ease-in-out infinite;
+    }
+    @keyframes floatLogo {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    /* ================= MARQUEE GENRES ================= */
+    .marquee-bar {
+      background: linear-gradient(90deg, var(--pink-hot), var(--surface-2), var(--cyan));
+      padding: 14px 0;
+      overflow: hidden;
+      white-space: nowrap;
+      border-top: 1px solid rgba(255,255,255,0.15);
+      border-bottom: 1px solid rgba(255,255,255,0.15);
+    }
+    .marquee-track {
+      display: inline-block;
+      animation: marquee 24s linear infinite;
+      font-weight: 900;
+      font-size: 1rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .marquee-track span { margin: 0 20px; }
+    .marquee-track span::after { content: "★"; margin-left: 40px; color: var(--lime); }
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* ================= ABOUT ================= */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .about-card-img {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 2px solid rgba(0, 229, 255, 0.35);
+      box-shadow: var(--glow-cyan);
+    }
+    .about-card-img img {
+      width: 100%;
+      height: 440px;
+      object-fit: cover;
+    }
+    .about-text p { color: var(--muted); margin-bottom: 16px; font-size: 1.05rem; }
+    .event-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+    .pill {
+      padding: 8px 18px;
+      border-radius: 999px;
+      background: rgba(255, 42, 163, 0.12);
+      border: 1px solid rgba(255, 42, 163, 0.45);
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .pill.cyan {
+      background: rgba(0, 229, 255, 0.12);
+      border-color: rgba(0, 229, 255, 0.45);
+    }
+    .pill.lime {
+      background: rgba(184, 255, 44, 0.12);
+      border-color: rgba(184, 255, 44, 0.45);
+    }
+
+    /* ================= VIDEO & PHOTO GALLERY ================= */
+    .shorts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 22px;
+      margin-bottom: 40px;
+    }
+    .short-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.08);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+      transition: transform 0.25s, border-color 0.25s;
+    }
+    .short-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--cyan);
+    }
+    .short-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      background: #000;
+    }
+    .short-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .photo-item {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.1);
+      cursor: pointer;
+    }
+    .photo-item img {
+      width: 100%;
+      height: 340px;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+    .photo-item:hover img { transform: scale(1.05); }
+
+    /* ================= BOOKING ================= */
+    .booking-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 48px;
+    }
+    .contact-box {
+      background: var(--surface);
+      padding: 28px;
+      border-radius: var(--radius);
+      border: 1px solid rgba(255, 42, 163, 0.3);
+      margin-top: 20px;
+    }
+    .contact-box a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      color: var(--cyan);
+      font-weight: 700;
+      transition: color 0.2s;
+    }
+    .contact-box a:hover { color: var(--pink); }
+    .contact-box a:last-child { margin-bottom: 0; }
+
+    form {
+      display: grid;
+      gap: 14px;
+      background: var(--surface);
+      padding: 30px;
+      border-radius: var(--radius);
+      border: 1px solid rgba(0, 229, 255, 0.25);
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 14px 16px;
+      background: var(--bg-deep);
+      border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 10px;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: 2px solid var(--pink);
+      border-color: transparent;
+    }
+    textarea { min-height: 110px; resize: vertical; }
+    .form-status {
+      font-size: 0.95rem;
+      font-weight: 700;
+      display: none;
+      padding: 12px 16px;
+      border-radius: 10px;
+    }
+    .form-status.success {
+      display: block;
+      background: rgba(184, 255, 44, 0.15);
+      border: 1px solid var(--lime);
+      color: var(--lime);
+    }
+    .form-status.error {
+      display: block;
+      background: rgba(255, 42, 163, 0.15);
+      border: 1px solid var(--pink);
+      color: var(--pink);
+    }
+
+    /* ================= FOOTER ================= */
+    footer {
+      border-top: 1px solid rgba(255, 42, 163, 0.25);
+      padding: 44px 0;
+      text-align: center;
+      background: var(--bg-deep);
+    }
+    .social-row {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .social-row a {
+      padding: 10px 20px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid rgba(0, 229, 255, 0.35);
+      font-weight: 700;
+      font-size: 0.9rem;
+      transition: all 0.2s;
+    }
+    .social-row a:hover {
+      background: var(--pink);
+      color: #0e0520;
+      border-color: var(--pink);
+    }
+
+    /* ================= LIGHTBOX ================= */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(8, 2, 20, 0.92);
+      z-index: 2000;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .lightbox.active { display: flex; }
+    .lightbox img {
+      max-width: 92vw;
+      max-height: 85vh;
+      border-radius: 12px;
+      border: 2px solid var(--cyan);
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 20px;
+      right: 28px;
+      font-size: 2.2rem;
+      color: #fff;
+      cursor: pointer;
+      background: none;
+      border: none;
+    }
+
+    /* ================= AI CHAT WIDGET ================= */
+    .chat-launcher {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 1500;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 22px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--pink), var(--cyan));
+      color: #0e0520;
+      font-weight: 900;
+      font-size: 0.95rem;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 8px 30px rgba(255, 42, 163, 0.55);
+      transition: transform 0.2s;
+    }
+    .chat-launcher:hover { transform: translateY(-3px) scale(1.03); }
+
+    .chat-window {
+      position: fixed;
+      bottom: 92px;
+      right: 24px;
+      width: min(380px, calc(100vw - 32px));
+      height: min(540px, calc(100vh - 120px));
+      background: var(--bg-deep);
+      border: 1.5px solid rgba(0, 229, 255, 0.45);
+      border-radius: 20px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.65), var(--glow-pink);
+      z-index: 1500;
+      display: none;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .chat-window.open { display: flex; }
+
+    .chat-header {
+      padding: 16px 18px;
+      background: linear-gradient(135deg, var(--surface-2), var(--surface));
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .chat-header-title {
+      font-weight: 900;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .chat-status-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--lime);
+      box-shadow: 0 0 10px var(--lime);
+    }
+    .chat-close {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-size: 1.5rem;
+      cursor: pointer;
+      line-height: 1;
+    }
+
+    .chat-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .chat-msg {
+      max-width: 86%;
+      padding: 12px 14px;
+      border-radius: 14px;
+      font-size: 0.92rem;
+      line-height: 1.45;
+      white-space: pre-wrap;
+    }
+    .chat-msg.bot {
+      align-self: flex-start;
+      background: var(--surface);
+      border: 1px solid rgba(0, 229, 255, 0.25);
+      color: var(--text);
+    }
+    .chat-msg.user {
+      align-self: flex-end;
+      background: linear-gradient(135deg, var(--pink), var(--pink-hot));
+      color: #0e0520;
+      font-weight: 700;
+    }
+    .chat-quick {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 0 16px 10px;
+    }
+    .chat-quick button {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(184, 255, 44, 0.4);
+      color: var(--lime);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .chat-quick button:hover { background: rgba(184, 255, 44, 0.15); }
+
+    .chat-input-row {
+      display: flex;
+      gap: 8px;
+      padding: 12px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      background: var(--surface);
+    }
+    .chat-input-row input {
+      flex: 1;
+      padding: 12px 14px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+    .chat-input-row button {
+      padding: 0 18px;
+      border-radius: 999px;
+      border: none;
+      background: linear-gradient(135deg, var(--cyan), var(--lime));
+      color: #0e0520;
+      font-weight: 900;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .chat-input-row button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 860px) {
+      .nav-links { display: none; }
+      .menu-toggle { display: block; }
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--bg-deep);
+        padding: 22px 5%;
+        gap: 16px;
+        border-bottom: 1px solid var(--pink);
+      }
+      .hero-grid, .about-grid, .booking-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-logo-wrap { order: -1; }
+      .hero-logo-wrap img { width: min(280px, 75%); }
+      .chat-launcher { bottom: 16px; right: 16px; padding: 12px 18px; font-size: 0.88rem; }
+      .chat-window { bottom: 78px; right: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#" class="brand">
+          <img src="logo.jpg" alt="DJ Zemaw Logo" />
+          <div class="brand-text">DJ <span>Zemaw</span></div>
+        </a>
+        <button class="menu-toggle" aria-label="Menu">☰</button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#videos">Videos & Photos</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#book" class="btn btn-primary">Book Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Ethiopian • Eritrean • Afrobeats • Amapiano • Hip-Hop • Pop</span>
+        <h1>Immersive Sound.<br><span class="gradient">Unforgettable Moments.</span></h1>
+        <p>Vibrant energy, elevated vibe. DJ Zemaw brings the ultimate soundtrack to your wedding, birthday, graduation, corporate event, or cultural celebration.</p>
+        <div class="hero-buttons">
+          <a href="#book" class="btn btn-primary">Book DJ Zemaw</a>
+          <a href="#videos" class="btn btn-outline">Watch Live Clips</a>
+        </div>
+      </div>
+      <div class="hero-logo-wrap">
+        <img src="logo.jpg" alt="DJ Zemaw Official Logo" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MARQUEE ================= -->
+  <div class="marquee-bar">
+    <div class="marquee-track">
+      <span>ETHIOPIAN</span><span>ERITREAN</span><span>AFROBEATS</span><span>AMAPIANO</span><span>HIP-HOP</span><span>POP</span>
+      <span>ETHIOPIAN</span><span>ERITREAN</span><span>AFROBEATS</span><span>AMAPIANO</span><span>HIP-HOP</span><span>POP</span>
+    </div>
+  </div>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about">
+    <div class="container about-grid">
+      <div class="about-card-img">
+        <img src="gallery-2.jpg" alt="DJ Zemaw cultural event celebration" />
+      </div>
+      <div class="about-text">
+        <h2>More Than a DJ — The Vibe Curator</h2>
+        <p>DJ Zemaw specializes in bridging rich Ethiopian and Eritrean musical traditions with global Afrobeats, Amapiano, Hip-Hop, and Pop energy. Whether it’s an intimate family celebration or a packed dance floor, every set is crafted to keep guests on their feet.</p>
+        <p>Based in the Washington D.C. / DMV area and available for events everywhere.</p>
+        <div class="event-pills">
+          <span class="pill">Weddings</span>
+          <span class="pill cyan">Birthdays</span>
+          <span class="pill lime">Graduations</span>
+          <span class="pill">Corporate Events</span>
+          <span class="pill cyan">Cultural Celebrations</span>
+          <span class="pill lime">Private Parties</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= VIDEOS & PHOTOS (AUTO-LOADED) ================= -->
+  <section id="videos">
+    <div class="container">
+      <h2>Videos & Gallery</h2>
+      <p class="section-sub">Latest clips straight from DJ Zemaw's YouTube channel — updated automatically.</p>
+
+      <div class="shorts-grid" id="ytGrid">
+        <p style="color: var(--muted);">Loading latest videos…</p>
+      </div>
+
+      <div style="margin: 42px 0;">
+        <a href="https://www.youtube.com/@DJZemaw" target="_blank" rel="noopener" class="btn btn-lime">▶ View All Videos on YouTube (@DJZemaw)</a>
+      </div>
+
+      <div class="photo-grid">
+        <div class="photo-item" onclick="openLightbox('gallery-1.jpg')">
+          <img src="gallery-1.jpg" alt="Traditional celebration crowd" />
+        </div>
+        <div class="photo-item" onclick="openLightbox('gallery-2.jpg')">
+          <img src="gallery-2.jpg" alt="Traditional Ethiopian/Eritrean dance celebration" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EVENTS / CTA ================= -->
+  <section id="events">
+    <div class="container">
+      <h2>Book the Energy</h2>
+      <p class="section-sub">Available for Weddings, Birthdays, Graduations, Corporate Events, and Cultural Celebrations. Bring DJ Zemaw to your next unforgettable night.</p>
+      <div style="display:flex; gap:14px; flex-wrap:wrap;">
+        <a href="tel:+12023527923" class="btn btn-primary">Call +1 (202) 352-7923</a>
+        <a href="https://wa.me/12023527923" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp DJ Zemaw</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BOOKING FORM ================= -->
+  <section id="book">
+    <div class="container booking-grid">
+      <div>
+        <h2>Let’s Make Your Event Legendary</h2>
+        <p class="section-sub">Send a booking request with your event date, location, and vibe. We respond fast.</p>
+        <div class="contact-box">
+          <a href="mailto:djzemaw@gmail.com">📧 djzemaw@gmail.com</a>
+          <a href="tel:+12023527923">📞 +1 (202) 352-7923</a>
+          <a href="https://wa.me/12023527923" target="_blank" rel="noopener">💬 WhatsApp: +1 202 352 7923</a>
+          <a href="https://instagram.com/djzemaw" target="_blank" rel="noopener">📸 Instagram: @djzemaw</a>
+          <a href="https://tiktok.com/@djzemaw" target="_blank" rel="noopener">🎵 TikTok: @djzemaw</a>
+          <a href="https://www.youtube.com/@DJZemaw" target="_blank" rel="noopener">▶ YouTube: @DJZemaw</a>
+        </div>
+      </div>
+
+      <form id="bookingForm" action="https://api.web3forms.com/submit" method="POST">
+        <!-- Replace with your free Web3Forms access key (sent to djzemaw@gmail.com) -->
+        <input type="hidden" name="access_key" value="PASTE_WEB3FORMS_ACCESS_KEY_HERE" />
+        <input type="hidden" name="subject" value="New Booking Request — DJ Zemaw Website" />
+        <input type="hidden" name="from_name" value="DJ Zemaw Website" />
+
+        <input type="text" name="name" placeholder="Your Full Name" required />
+        <input type="tel" name="phone" placeholder="Phone Number" required />
+        <input type="email" name="email" placeholder="Email Address" required />
+        <input type="date" name="event_date" required />
+        <select name="event_type" required>
+          <option value="">Select Event Type</option>
+          <option value="wedding">Wedding</option>
+          <option value="birthday">Birthday</option>
+          <option value="graduation">Graduation</option>
+          <option value="corporate">Corporate Event</option>
+          <option value="cultural">Ethiopian / Eritrean Cultural Event</option>
+          <option value="private">Private Party / Other</option>
+        </select>
+        <textarea name="message" placeholder="Tell DJ Zemaw about your event, venue, and time..."></textarea>
+        <button type="submit" class="btn btn-primary" id="submitBtn">Send Booking Request</button>
+        <div class="form-status" id="formStatus"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <div class="container">
+      <div class="social-row">
+        <a href="https://instagram.com/djzemaw" target="_blank" rel="noopener">Instagram @djzemaw</a>
+        <a href="https://tiktok.com/@djzemaw" target="_blank" rel="noopener">TikTok @djzemaw</a>
+        <a href="https://www.youtube.com/@DJZemaw" target="_blank" rel="noopener">YouTube @DJZemaw</a>
+        <a href="mailto:djzemaw@gmail.com">djzemaw@gmail.com</a>
+        <a href="tel:+12023527923">+1 (202) 352-7923</a>
+      </div>
+      <p>© <span id="year"></span> DJ Zemaw. Immersive Sound • Vibrant Energy • Elevated Vibe • Unforgettable Moments.</p>
+    </div>
+  </footer>
+
+  <!-- ================= LIGHTBOX ================= -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" onclick="closeLightbox()">×</button>
+    <img id="lightboxImg" src="" alt="Expanded gallery image" />
+  </div>
+
+  <!-- ================= AI CHAT WIDGET ================= -->
+  <button class="chat-launcher" id="chatLauncher">💬 Ask DJ Zemaw AI</button>
+
+  <div class="chat-window" id="chatWindow">
+    <div class="chat-header">
+      <div class="chat-header-title">
+        <span class="chat-status-dot"></span> DJ Zemaw AI Assistant
+      </div>
+      <button class="chat-close" id="chatClose" aria-label="Close chat">×</button>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+      <div class="chat-msg bot">Hey! I’m DJ Zemaw’s AI assistant. Ask me about genres, event types, or availability — or tell me your event date and I’ll help you book.</div>
+    </div>
+    <div class="chat-quick" id="chatQuick">
+      <button data-q="What genres do you play?">Genres</button>
+      <button data-q="Do you DJ weddings and cultural events?">Weddings & Cultural</button>
+      <button data-q="How do I book DJ Zemaw?">How to Book</button>
+    </div>
+    <form class="chat-input-row" id="chatForm">
+      <input type="text" id="chatInput" placeholder="Ask about availability, genres, booking…" autocomplete="off" />
+      <button type="submit" id="chatSend">Send</button>
+    </form>
+  </div>
+
+  <script>
+    /* ================= NAV & YEAR ================= */
+    const toggle = document.querySelector('.menu-toggle');
+    const navLinks = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    /* ================= LIGHTBOX ================= */
+    function openLightbox(src) {
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightbox').classList.add('active');
+    }
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('active');
+    }
+
+    /* ================= BOOKING FORM (Web3Forms AJAX) ================= */
+    const bookingForm = document.getElementById('bookingForm');
+    const formStatus = document.getElementById('formStatus');
+    const submitBtn = document.getElementById('submitBtn');
+
+    bookingForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      formStatus.className = 'form-status';
+      formStatus.textContent = '';
+
+      if (bookingForm.access_key.value.includes('PASTE_')) {
+        formStatus.className = 'form-status error';
+        formStatus.textContent = 'Form not configured yet: paste your Web3Forms access key into index.html.';
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending…';
+
+      const formData = new FormData(bookingForm);
+      const object = Object.fromEntries(formData);
+      const json = JSON.stringify(object);
+
+      try {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json'
+          },
+          body: json
+        });
+        const data = await res.json();
+
+        if (data.success) {
+          formStatus.className = 'form-status success';
+          formStatus.textContent = 'Booking request sent! DJ Zemaw will reply to you soon.';
+          bookingForm.reset();
+        } else {
+          formStatus.className = 'form-status error';
+          formStatus.textContent = data.message || 'Something went wrong. Please call or WhatsApp +1 (202) 352-7923.';
+        }
+      } catch (err) {
+        formStatus.className = 'form-status error';
+        formStatus.textContent = 'Network error. Please email djzemaw@gmail.com or call +1 (202) 352-7923.';
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Send Booking Request';
+      }
+    });
+
+    /* ================= YOUTUBE AUTO-LOADER ================= */
+    /* 1. Paste your Google Cloud YouTube Data API v3 key below */
+    const YT_API_KEY = 'PASTE_YOUTUBE_API_KEY_HERE';
+
+    /* 2. Channel handle (without @) — or replace with UC... channel ID if preferred */
+    const YT_CHANNEL_HANDLE = 'DJZemaw';
+
+    const YT_MAX_RESULTS = 12;
+
+    /* Fallback shorts if API is not configured yet or fails */
+    const FALLBACK_SHORTS = [
+      'ejvQPFUjvUA',
+      'DDkqKXrWky4',
+      '9XhL0VWCLec',
+      'wqHvfyN5JNw'
+    ];
+
+    function renderYoutubeCards(videoIds) {
+      const grid = document.getElementById('ytGrid');
+      grid.innerHTML = '';
+      videoIds.forEach(videoId => {
+        const card = document.createElement('div');
+        card.className = 'short-card';
+        card.innerHTML = `
+          <div class="short-frame">
+            <iframe
+              src="https://www.youtube.com/embed/${videoId}"
+              title="DJ Zemaw YouTube clip"
+              allowfullscreen
+              loading="lazy">
+            </iframe>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    async function loadYouTubeVideos() {
+      const grid = document.getElementById('ytGrid');
+
+      if (!YT_API_KEY || YT_API_KEY.includes('PASTE_')) {
+        renderYoutubeCards(FALLBACK_SHORTS);
+        return;
+      }
+
+      try {
+        // Step A: Resolve uploads playlist ID via channel handle
+        const channelRes = await fetch(
+          `https://www.googleapis.com/youtube/v3/channels?part=contentDetails&forHandle=${encodeURIComponent(YT_CHANNEL_HANDLE)}&key=${YT_API_KEY}`
+        );
+        const channelData = await channelRes.json();
+
+        if (!channelData.items || !channelData.items.length) {
+          renderYoutubeCards(FALLBACK_SHORTS);
+          return;
+        }
+
+        const uploadsPlaylistId = channelData.items[0].contentDetails.relatedPlaylists.uploads;
+
+        // Step B: Fetch latest uploads
+        const playlistRes = await fetch(
+          `https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&playlistId=${uploadsPlaylistId}&maxResults=${YT_MAX_RESULTS}&key=${YT_API_KEY}`
+        );
+        const playlistData = await playlistRes.json();
+
+        if (!playlistData.items || !playlistData.items.length) {
+          renderYoutubeCards(FALLBACK_SHORTS);
+          return;
+        }
+
+        const videoIds = playlistData.items.map(item => item.snippet.resourceId.videoId);
+        renderYoutubeCards(videoIds);
+      } catch (error) {
+        console.error('YouTube API error:', error);
+        renderYoutubeCards(FALLBACK_SHORTS);
+      }
+    }
+
+    loadYouTubeVideos();
+
+    /* ================= AI CHAT WIDGET ================= */
+    const chatLauncher = document.getElementById('chatLauncher');
+    const chatWindow = document.getElementById('chatWindow');
+    const chatClose = document.getElementById('chatClose');
+    const chatMessages = document.getElementById('chatMessages');
+    const chatForm = document.getElementById('chatForm');
+    const chatInput = document.getElementById('chatInput');
+    const chatSend = document.getElementById('chatSend');
+    const chatQuick = document.getElementById('chatQuick');
+
+    let chatHistory = [
+      {
+        role: 'assistant',
+        content: "Hey! I’m DJ Zemaw’s AI assistant. Ask me about genres, event types, or availability — or tell me your event date and I’ll help you book."
+      }
+    ];
+
+    chatLauncher.addEventListener('click', () => {
+      chatWindow.classList.toggle('open');
+      if (chatWindow.classList.contains('open')) chatInput.focus();
+    });
+    chatClose.addEventListener('click', () => chatWindow.classList.remove('open'));
+
+    function appendMessage(role, text) {
+      const div = document.createElement('div');
+      div.className = `chat-msg ${role === 'user' ? 'user' : 'bot'}`;
+      div.textContent = text;
+      chatMessages.appendChild(div);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    async function sendChatMessage(userText) {
+      const text = userText.trim();
+      if (!text) return;
+
+      appendMessage('user', text);
+      chatHistory.push({ role: 'user', content: text });
+
+      chatInput.value = '';
+      chatSend.disabled = true;
+      chatSend.textContent = '…';
+
+      try {
+        const res = await fetch('/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ messages: chatHistory })
+        });
+
+        if (!res.ok) throw new Error('API unavailable');
+
+        const data = await res.json();
+        const reply = data.reply || "I'm having trouble connecting right now. Please email djzemaw@gmail.com or call +1 (202) 352-7923.";
+
+        appendMessage('assistant', reply);
+        chatHistory.push({ role: 'assistant', content: reply });
+      } catch (err) {
+        // Graceful fallback if AI backend isn't deployed yet
+        const fallback = "I'm offline right now, but you can book DJ Zemaw directly:\n📧 djzemaw@gmail.com\n📞 +1 (202) 352-7923\n💬 WhatsApp: wa.me/12023527923\n\nGenres: Ethiopian, Eritrean, Afrobeats, Amapiano, Hip-Hop, Pop.\nEvents: Weddings, Birthdays, Graduations, Corporate & Cultural Events.";
+        appendMessage('assistant', fallback);
+        chatHistory.push({ role: 'assistant', content: fallback });
+      } finally {
+        chatSend.disabled = false;
+        chatSend.textContent = 'Send';
+      }
+    }
+
+    chatForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      sendChatMessage(chatInput.value);
+    });
+
+    chatQuick.addEventListener('click', (e) => {
+      if (e.target.tagName === 'BUTTON' && e.target.dataset.q) {
+        sendChatMessage(e.target.dataset.q);
+      }
+    });
+  </script>
+</body>
+</html>
